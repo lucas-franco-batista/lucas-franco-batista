@@ -9,6 +9,13 @@
 *  Atualmente estou estudando no projeto DevMentors
 *  Colaborei para um jogo de 10.000+ players
 
+
+### Minhas tecnologias
+
+*PhP
+*Lua
+*Js
+
 ---------------------------------------
 
 ###  About me
@@ -21,3 +28,10 @@
 *  Currently learning Lua and PHP
 *  Studying software development at the DevMentors project
 *  Contributed to a game with 10,000+ players
+
+
+###My tecnologies
+
+*PhP
+*Lua
+*Js
