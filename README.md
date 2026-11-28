@@ -16,6 +16,10 @@
 * Lua
 * Js
 
+### Meus hobbies
+* Jogar
+* Programar
+
 ---------------------------------------
 
 ###  About me
@@ -35,3 +39,7 @@
 * PhP
 * Lua
 * Js
+
+### My hobbies
+* Play games
+* Program
