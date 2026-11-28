@@ -30,7 +30,7 @@
 *  Contributed to a game with 10,000+ players
 
 
-###My tecnologies
+### My tecnologies
 
 * PhP
 * Lua
