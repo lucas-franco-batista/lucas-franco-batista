@@ -12,9 +12,9 @@
 
 ### Minhas tecnologias
 
-*PhP
-*Lua
-*Js
+* PhP
+* Lua
+* Js
 
 ---------------------------------------
 
@@ -32,6 +32,6 @@
 
 ###My tecnologies
 
-*PhP
-*Lua
-*Js
+* PhP
+* Lua
+* Js
