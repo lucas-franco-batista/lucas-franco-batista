@@ -1,27 +1,3 @@
-###  Sobre mim
-
-*  Nome: Lucas Franco Batista
-*  Idade: 14
-*  Localização: Brasil
-*  Foco: Desenvolvimento de jogos
-*  Atualmente estou participando dos torneios **TBR (Torneio Brasil de Robótica)** e **OBR (Olimpíada Brasileira de Robótica)**
-*  Estou aprendendo **Lua** e **PHP**
-*  Atualmente estou estudando no projeto DevMentors
-*  Colaborei para um jogo de 10.000+ players
-
-
-### Minhas tecnologias
-
-* PhP
-* Lua
-* Js
-
-### Meus hobbies
-* Jogar
-* Programar
-
----------------------------------------
-
 ###  About me
 
 *  Name: Lucas Franco Batista
